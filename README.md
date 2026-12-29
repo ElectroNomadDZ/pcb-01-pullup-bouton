@@ -1,2 +1,26 @@
-# pcb-01-pullup-bouton
-2-layer PCB with pull-up push button and power LED, designed in KiCad 9. Gerber files ready for any PCB manufacturer
+# PCB 01 – Pull-up Push Button with Power LED
+
+2-layer PCB (19 × 20.5 mm) designed in KiCad 9. Gerber files ready for any PCB manufacturer.
+
+## Function
+- When the button is pressed, the OUT signal goes from 5 V to 0 V (10 kΩ pull-up).
+- The LED shows that the board is powered.
+
+## Components
+| Ref | Part | Value |
+|-----|------|-------|
+| R1 | Pull-up resistor (SMD) | 10 kΩ |
+| R2 | LED resistor (SMD) | 1 kΩ |
+| D1 | LED (SMD) | LED |
+| SW1 | Push button (through-hole) | SW_Push |
+| J1 | 3-pin header: +5V, OUT, GND | Conn_01x03 |
+
+## Design work
+- Schematic, ERC and SPICE simulation
+- Component placement and routing on the top layer
+- GND plane on the bottom layer, with a via for D1
+- DRC: 0 errors, 0 unconnected items
+
+## Files
+- `pullup-bouton.kicad_pro`, `.kicad_sch`, `.kicad_pcb`: KiCad project
+- `gerber.zip`: Gerber and drill files
