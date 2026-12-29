@@ -1,7 +1,7 @@
 # PCB 01 – Pull-up Push Button with Power LED
 
 2-layer PCB (19 × 20.5 mm) designed in KiCad 9. Gerber files ready for any PCB manufacturer.
-<img width="578" height="485" alt="image" src="https://github.com/user-attachments/assets/4980b6cb-26b3-462b-8ba7-8ea1bbc03b31" />
+![3D view](pullup-3d.png)
 
 ## Function
 - When the button is pressed, the OUT signal goes from 5 V to 0 V (10 kΩ pull-up).
